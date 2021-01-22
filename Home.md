@@ -4,7 +4,6 @@ Welcome to Super Farmer wiki.
 
 ## Table of content:
 1. [About Super Farmer](#asu)
-    1.	[About](#about)
     2.	[Rules](#rules)
     3.	[Manual](#manual)
 2. [Development info](#dev-info)
@@ -20,10 +19,6 @@ Welcome to Super Farmer wiki.
     2.	[Helpful links](#links)
 
 ## About Super Farmer<a name="asu"></a>
-
-### About<a name="about"></a>
-
-Super Farmer is a board game designed by Karol Borsuk, professor of Warsaw University, in Warsaw in 1943. The game is for 2 to 4 players, which will compete to became the greatest breeder. To achieve this victory, you have to be first to acquire at least one rabbit, sheep, pig, cow and horse. You also have to protect your herd from threats like fox and wolf. With help comes two dogs, small that protects from fox, and big, that protects from wolf. Players should have at least 7 years.
 
 ### Rules<a name="rules"></a>
 
@@ -71,7 +66,7 @@ We are using jest as our main testing tool. For E2E testing we will use cypress.
 Don’t commit to develop or main branches. Create an individual branch for every bug/feature. Follow that naming convention:
 > `<type of issue>/#<number of issue>-<name referring to issue title>`
 
-Create branch from up-to-date develop branch. Before creating pull request merge your branch with develop and resolve eventual conflicts. Remember to format your code with format script (`npm run format`) and push changes to origin. In every PR should be at least to reviewers, where one of them should be Techlead or someone indicated by him. In pull request description write closes #<number of issue>. 
+Create branch from up-to-date develop branch. Before creating pull request merge your branch with develop and resolve eventual conflicts. Remember to format your code with format script (`npm run format`) and push changes to origin. In every PR should be at least two reviewers, where one of them should be Techlead or someone indicated by him. In pull request description write closes #<number of issue>. 
 
 ### Comments<a name="comments"></a>
 
