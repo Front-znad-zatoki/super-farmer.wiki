@@ -3,7 +3,7 @@
 Welcome to Super Farmer wiki.
 
 ## Table of content:
-1. [About Super Farmer](#asu)
+1. [About Game](#asu)
     1.	[Rules](#rules)
     2.	[Manual](#manual)
 2. [Development info](#dev-info)
@@ -18,7 +18,7 @@ Welcome to Super Farmer wiki.
     1.	[Stack](#stack)
     2.	[Helpful links](#links)
 
-## About Super Farmer<a name="asu"></a>
+## About Game<a name="asu"></a>
 
 ### Rules<a name="rules"></a>
 
