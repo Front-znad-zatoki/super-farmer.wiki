@@ -83,6 +83,7 @@ Write `// FIX:` and `// TODO:` with short description, if you have to wait for o
 * Parcel
 * Lodash
 * Jest
+* Cypress
 
 ### Helpful links<a name="links"></a>
 
