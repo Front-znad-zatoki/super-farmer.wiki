@@ -4,8 +4,8 @@ Welcome to Super Farmer wiki.
 
 ## Table of content:
 1. [About Super Farmer](#asu)
-    2.	[Rules](#rules)
-    3.	[Manual](#manual)
+    1.	[Rules](#rules)
+    2.	[Manual](#manual)
 2. [Development info](#dev-info)
     1.	[Installation](#install)
     2.	[Running application](#run)
