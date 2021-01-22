@@ -3,12 +3,12 @@
 Welcome to Super Farmer wiki.
 
 ## Table of content:
-1. [About Game](#asu)
+1. [About The Game](#asu)
     1.	[Rules](#rules)
     2.	[Manual](#manual)
 2. [Development info](#dev-info)
     1.	[Installation](#install)
-    2.	[Running application](#run)
+    2.	[Running the application](#run)
     3.	[Code rules](#code-rules)
     4.	[Naming Convention](#naming)
     5.	[Testing](#tests)
@@ -18,11 +18,11 @@ Welcome to Super Farmer wiki.
     1.	[Stack](#stack)
     2.	[Helpful links](#links)
 
-## About Game<a name="asu"></a>
+## About The Game<a name="asu"></a>
 
 ### Rules<a name="rules"></a>
 
-Game is split into rounds, and each split into players turn, which split in two phases. 1st phase is trading phase, where player can make one exchange with player or bank. Exchange is restricted to global rules. 2nd phase is breeding phase, where players throws two 12 edge dice and breed animals, that have been shown. For each pair of animals on dices and in your herd of these kind, you get new one of its kind from bank. However, if dice will show fox, you have to discard all rabbits in your herd, and if it will show wolf, you have to discard all animals except horse. You can prevent these loses, if you have dog in your herd. Small dogs prevent from fox effect, big dogs prevent from wolf effect.
+Game is split into rounds. A single round consists of each player's turn, which is divided into two phases. First phase is a trading phase, in which a player can make one exchange with another player or the bank. Exchange is restricted to global rules. Second phase is a breeding phase, in which the player throws two different, 12 edge dice and is able to breed animals, that have been shown on the dice. For each pair of the same animals on the dice, or a single animal from the dice which could pair with one from your herd, a player receives a new animal of this kind from bank. However, if dice will show fox, a player has to discard all the rabbits from his herd, and if it will show wolf, all animals are discarded except for the horse. These losses can be prevented, if a player has a dog in the herd. Small dogs prevent from fox effect, big dogs prevent from wolf effect.
 
 ### Manual<a name="manual"></a>
 
@@ -36,11 +36,11 @@ To install this application, you have to install Git and Node.js on your machine
 
 ### Running application<a name="run"></a>
 
-After you have installed application, call start:dev script or simply use `npm run start:dev` in your command line in super-farmer directory. Application will be available on 127.0.0.1:8765
+After you have installed the application, call start:dev script or simply use `npm run start:dev` in your command line in super-farmer directory. Application will be available on 127.0.0.1:8765
 
 ### Code rules<a name="code-rules"></a>
 
-Write your code in a clear and understandable for everyone way. Remember about Clean Code, SOLID, DRY and KISS rules. Keep each component in separate file.
+Write your code in a clear and understandable way. Remember about Clean Code, SOLID, DRY and KISS rules. Keep each component in a separate file.
 
 Don’t style by tags or ID, use classes. When you write CSS remember about right order: 
 
@@ -66,7 +66,7 @@ We are using jest as our main testing tool. For E2E testing we will use cypress.
 Don’t commit to develop or main branches. Create an individual branch for every bug/feature. Follow that naming convention:
 > `<type of issue>/#<number of issue>-<name referring to issue title>`
 
-Create branch from up-to-date develop branch. Before creating pull request merge your branch with develop and resolve eventual conflicts. Remember to format your code with format script (`npm run format`) and push changes to origin. In every PR should be at least two reviewers, where one of them should be Techlead or someone indicated by him. In pull request description write closes #<number of issue>. 
+Create branch from up-to-date develop branch. Before creating pull request merge your branch with develop and resolve eventual conflicts. Remember to format your code with format script (`npm run format`) and push changes to origin. In every PR there should be at least two reviewers, where one of them should be Techlead or someone indicated by him. In pull request description write closes #<number of issue>. 
 
 ### Comments<a name="comments"></a>
 
