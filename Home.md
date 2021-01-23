@@ -1,6 +1,6 @@
 # DOCUMENTATION
 
-Welcome to Super Farmer wiki.
+Welcome to our game wiki.
 
 ## Table of content:
 1. [About The Game](#asu)
@@ -55,11 +55,11 @@ Push changes at least at the end of day, commit changes after you have finished 
 
 ### Naming convention<a name="naming"></a>
 
-Use pascal case in reusable components (i.e. `MenuButton`), and camel case in typescript filenames and class/method/variable names (i.e. `getRandomAnswer`).
+Use pascal case in reusable components and class names (i.e. `MenuButton`), and camel case in typescript filenames and method/variable names (i.e. `getRandomAnswer`). Keep interfaces in separate files, add Interface at the end of class (i.e. `PlayerInterface`). To import from file use import statements, i.e. `import App from './app/App'`. All enums will be written in uppercase and saved in constants directory.
 
 ### Testing<a name="tests"></a>
 
-We are using jest as our main testing tool. For E2E testing we will use cypress. To run all tests run script from IDE or type `npm run test` in console. Also you can check coverage of our code by typing `npm run test:cov`. Do not test plain objects and get/set methods.
+We are using jest as our main testing tool. For E2E testing we will use cypress. To run all tests run script from IDE or type `npm test` in console. Also you can check coverage of our code by typing `npm run test:cov`. Do not test plain objects and get/set methods.
 
 ### Pull Requests<a name="pr"></a>
 
