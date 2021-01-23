@@ -36,7 +36,7 @@ To install this application, you have to install Git and Node.js on your machine
 
 ### Running application<a name="run"></a>
 
-After you have installed the application, call start:dev script or simply use `npm run start:dev` in your command line in super-farmer directory. Application will be available on 127.0.0.1:8765
+After you have installed the application, call start script or simply use `npm start` in your command line in super-farmer directory. Application will be available on 127.0.0.1:8765
 
 ### Code rules<a name="code-rules"></a>
 
