@@ -57,7 +57,7 @@ Push changes at least at the end of day, commit changes after you have finished 
 
 ### Naming convention<a name="naming"></a>
 
-Use pascal case in reusable components and class names (i.e. `MenuButton`), and camel case in typescript filenames and method/variable names (i.e. `getRandomAnswer`). Keep interfaces in separate files, add Interface at the end of class (i.e. `PlayerInterface`). To import from file use import statements, i.e. `import App from './app/App'`. All enums will be written in uppercase and saved in constants directory.
+Use pascal case in reusable components and class names (i.e. `MenuButton`), and camel case in typescript filenames and method/variable names (i.e. `getRandomAnswer`). Keep interfaces in separate files, add Interface at the end of class (i.e. `PlayerInterface`). To import from file use import statements, i.e. `import App from './app/App'`. All enums will be written in uppercase and saved in `enums` directory.
 
 ### Testing<a name="tests"></a>
 
