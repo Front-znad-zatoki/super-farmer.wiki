@@ -44,9 +44,11 @@ Write your code in a clear and understandable way. Remember about Clean Code, SO
 
 Don’t style by tags or ID, use classes. When you write CSS remember about right order: 
 
-1. Position, 
-2. Box modeling, 
-3. Rest. 
+1. Box
+2. Border
+3. Background
+4. Text
+5. Other 
 
 And remember to write a test before you start writing a method. While writing a test keep FIRST rules.
 
