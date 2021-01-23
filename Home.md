@@ -63,6 +63,8 @@ Use pascal case in reusable components and class names (i.e. `MenuButton`), and 
 
 We are using jest as our main testing tool. For E2E testing we will use cypress. To run all tests run script from IDE or type `npm test` in console. To run tests from single file call `npm test test/<filename>`. Also you can check coverage of our code by typing `npm run test:cov`. Do not test plain objects, get/set methods and methods with unpredictable results (random/current time). Name file with tests like `<filename of tested class>.spec.ts` i.e. `calculator.spec.ts`. Run tests to your method every time you change something in it, and once you have done, run all tests to ensure, that everything works well.
 
+As we are using TDD, make sure that tests for method will be added in first commit.
+
 ### Pull Requests<a name="pr"></a>
 
 Don’t commit to develop or main branches. Create an individual branch for every bug/feature. Follow that naming convention:
