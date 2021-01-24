@@ -44,28 +44,28 @@ Write your code in a clear and understandable way. Remember about Clean Code, SO
 
 Don’t style by tags or ID, use classes. When you write CSS remember about right order: 
 
-1. Positioning
-    1. position
-    2. z-index
-    3. top 
-    4. right
-    5. bottom
-    6. left
-2. Display and box model
-    1. display
-    2. overflow
-    3. box-sizing
-    4. width
-    5. height
-    6. padding
-    7. border
-    8. margin
-3. Other
-    1. background
-    2. color
-    3. font-family
-    4. font-size
-    5. text-align
+1. Positioning: 
+  I - position,
+  II - z-index,
+  III - top,
+  IV - right,
+  V - bottom,
+  VI - left
+2. Display and box model: 
+  I - display,
+  II - overflow,
+  III - box-sizing,
+  IV - width,
+  V - height,
+  VI - padding,
+  VII - border,
+  VIII - margin
+3. Other: 
+  I - background,
+  II - color,
+  III - font-family,
+  IV - font-size,
+  V - text-align
 
 And remember to write a test before you start writing a method. While writing a test keep FIRST rules.
 
