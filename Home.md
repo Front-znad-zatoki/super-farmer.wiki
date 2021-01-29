@@ -41,6 +41,18 @@ After you have installed the application, call start script or simply use `npm s
 ### Code rules<a name="code-rules"></a>
 
 Write your code in a clear and understandable way. Remember about Clean Code, SOLID, DRY and KISS rules. Keep each component in a separate file.
+When you add new method, add defining comment, so IDE can assist with method description. I.e.:
+```
+   /**
+   * Gets an offer from player and returns true or false if transaction can be made processed and process it if possible
+   * @param offer accepts tuple with offer containing animal name and quantity to be sold
+   * @param player accepts instance of Player class, which wants to sell his animals
+   * @param target accepts tuple with desired animal(s) containing desired animal name and quantity to buy
+   * @param bank accepts instance of Bank class, to whom will be animals sold
+   * @returns true if transaction will be processed, and false otherwise
+   */
+```
+To demonstrate new functionality, add functionality demo file in Demo directory and don't modify App.ts, if it's not necessary.
 
 Don’t style by tags or ID, use classes. When you write CSS remember about right order: 
 
