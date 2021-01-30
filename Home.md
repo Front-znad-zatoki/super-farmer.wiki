@@ -52,7 +52,7 @@ When you add new method, add defining comment, so IDE can assist with method des
    * @returns true if transaction will be processed, and false otherwise
    */
 ```
-To demonstrate new functionality, add functionality demo file in Demo directory and don't modify App.ts, if it's not necessary.
+To demonstrate new functionality, add functionality demo file in `manuals` directory and don't modify App.ts, if it's not necessary.
 
 Don’t style by tags or ID, use classes. When you write CSS remember about right order: 
 
