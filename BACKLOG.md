@@ -23,7 +23,7 @@
    - [ ] wybór avataru
    - [ ] wybór koloru
 
-4. GameView
+4. BoardWindow
 
    - [ ] PlayersBoards
 
@@ -40,7 +40,7 @@
 
      - [ ] Wyświetlanie ilości dostępnych zwierząt
 
-   - [ ] TradeView
+   - [ ] TradeModal
 
      - [ ] Wymiana zwierząt jeden do jednego
 
