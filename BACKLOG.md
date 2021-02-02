@@ -89,10 +89,8 @@
 1. Projekty layoutów w figmie - klient?
 2. RulesModal - klient?
    - [ ] szkic lo-fi
-   - [ ] realizacja
 3. CreditsModal - klient?
    - [ ] szkic lo-fi
-   - [ ] realizacja
 4. Rozszerzenie widoku PlayerBoard o planszę
 5. Trzecia kostka
 6. Slot Machine
